@@ -18,20 +18,30 @@ public class inTake extends AppCompatActivity {
 RadioButton easy,hard;
 EditText editText;
 Spinner spinner;
+UserInput userInput;
+
 String name;
-Intent ToEasy, ToHard, ToMathEasy, ToMathHard;
+Intent ToEasy, ToHard, ToMathEasy, ToMathHard, exportInfo;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_intake);
         initComponents();
+
         easy.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
+                name=editText.getText().toString();
                 if (spinner.getSelectedItem().toString().equals("סדרה חשבונית")){
+                    name=editText.getText().toString();
+                    userInput=new UserInput(name,"סדרה חשבונית","קשה");
+                    ToMathEasy.putExtra("user", userInput);
                     startActivity(ToMathEasy);
                 }
             if (spinner.getSelectedItem().toString().equals("סדרה הנדסית")){
+                name=editText.getText().toString();
+                userInput=new UserInput(name,"סדרה הנדסית","קשה");
+                ToEasy.putExtra("user", userInput);
                 startActivity(ToEasy);
             }
             }
@@ -39,9 +49,16 @@ Intent ToEasy, ToHard, ToMathEasy, ToMathHard;
         hard.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                if (spinner.getSelectedItem().toString().equals("סדרה חשבונית")){
-                startActivity(ToMathHard);}
+                name=editText.getText().toString();
+                if (spinner.getSelectedItem().toString().equals("סדרה חשבונית")) {
+
+                    userInput=new UserInput(name,"סדרה חשבונית","קשה");
+                    ToMathHard.putExtra("user", userInput);
+                    startActivity(ToMathHard);
+                }
                 if (spinner.getSelectedItem().toString().equals("סדרה הנדסית")){
+                    userInput=new UserInput(name,"סדרה הנדסית","קשה");
+                    ToHard.putExtra("user",userInput);
                     startActivity(ToHard);
                 }
             }
@@ -70,12 +87,11 @@ Intent ToEasy, ToHard, ToMathEasy, ToMathHard;
         easy=findViewById(R.id.easy);
         hard=findViewById(R.id.hard);
         editText=findViewById(R.id.Nameedittext);
-        ToEasy =new Intent(inTake.this, EasyFirstLevel.class);
+        ToEasy =new Intent(inTake.this, engineeringSequenceEasyFirstLevel.class);
         spinner=findViewById(R.id.spinner);
-        ToHard =new Intent(inTake.this, HardFirstLevel.class);
-        name=editText.getText().toString();
-        ToMathEasy =new Intent(inTake.this, MathFirstEasy.class);
-        ToMathHard =new Intent(inTake.this,MathFirstHard.class);
+        ToHard =new Intent(inTake.this, engineeringSequenceHardFirstLevel.class);
+        ToMathEasy =new Intent(inTake.this, mathSequenceFirstLevelEasy.class);
+        ToMathHard =new Intent(inTake.this,mathSequenceFirstLevelHard.class);
 
     }
 }

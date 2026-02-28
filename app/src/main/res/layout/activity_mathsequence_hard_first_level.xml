@@ -5,7 +5,8 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MathFirstHard">
+android:background="#9ED9CC"
+    tools:context=".mathSequenceFirstLevelHard">
     <RadioGroup
         android:layout_width="366dp"
         android:layout_height="227dp"
@@ -63,7 +64,7 @@
     </RadioGroup>
 
     <TextView
-        android:id="@+id/textView"
+        android:id="@+id/FirstTV"
         android:layout_width="369dp"
         android:layout_height="223dp"
         android:textColor="@color/black"

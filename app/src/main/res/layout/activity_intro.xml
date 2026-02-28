@@ -45,14 +45,14 @@
         app:layout_constraintHorizontal_bias="0.719"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="1.0"
+        app:layout_constraintVertical_bias="0.802"
         app:srcCompat="@drawable/ee" />
 
     <Button
         android:id="@+id/proceedButton"
         android:layout_width="401dp"
         android:layout_height="47dp"
-        android:backgroundTint="#F0E5E5"
+        android:backgroundTint="#259DFF"
         android:fontFamily="@font/font"
         android:text="Proceed"
         android:textColor="@color/black"
@@ -62,7 +62,7 @@
         app:layout_constraintHorizontal_bias="1.0"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.602" />
+        app:layout_constraintVertical_bias="0.52" />
 
 
 </androidx.constraintlayout.widget.ConstraintLayout>

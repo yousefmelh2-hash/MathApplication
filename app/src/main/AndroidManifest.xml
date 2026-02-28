@@ -12,43 +12,22 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Math">
         <activity
-            android:name=".Stats"
+            android:name=".Stats99"
+            android:exported="false" />
+
+
+        <activity
+            android:name=".mathSequenceFirstLevelHard"
+            android:exported="false" />
+
+        <activity
+            android:name=".mathSequenceFirstLevelEasy"
             android:exported="false" />
         <activity
-            android:name=".MathThirdHard"
+            android:name=".engineeringSequenceHardFirstLevel"
             android:exported="false" />
         <activity
-            android:name=".MathSecondHard"
-            android:exported="false" />
-        <activity
-            android:name=".MathThirdEasy"
-            android:exported="false" />
-        <activity
-            android:name=".MathFirstHard"
-            android:exported="false" />
-        <activity
-            android:name=".MathSecondEasy"
-            android:exported="false" />
-        <activity
-            android:name=".MathFirstEasy"
-            android:exported="false" />
-        <activity
-            android:name=".HardLevelThree"
-            android:exported="false" />
-        <activity
-            android:name=".HardSecondLevel"
-            android:exported="false" />
-        <activity
-            android:name=".HardFirstLevel"
-            android:exported="false" />
-        <activity
-            android:name=".EasyFirstLevel"
-            android:exported="false" />
-        <activity
-            android:name=".EasyThirdLevel"
-            android:exported="false" />
-        <activity
-            android:name=".EasySecondLevel"
+            android:name=".engineeringSequenceEasyFirstLevel"
             android:exported="false" />
         <activity
             android:name=".inTake"

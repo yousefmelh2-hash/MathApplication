@@ -4,10 +4,12 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
+    android:background="#9ED9CC"
     android:layout_height="match_parent"
-    tools:context=".MathSecondHard">
+    tools:context=".engineeringSequenceEasyFirstLevel">
 
     <RadioGroup
+        android:id="@+id/rgEngSeqEasy"
         android:layout_width="366dp"
         android:layout_height="227dp"
         app:layout_constraintBottom_toBottomOf="parent"
@@ -22,18 +24,18 @@
             android:layout_width="240dp"
             android:layout_height="44dp"
             android:textColor="@color/black"
-            android:text="3"
+            android:text="512"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
 
         <RadioButton
-            android:id="@+id/Radiobutton1"
+            android:id="@+id/RadiobuttonTrue"
             android:layout_width="240dp"
             android:layout_height="44dp"
             android:textColor="@color/black"
-            android:text="-5"
+            android:text="1024"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
@@ -44,17 +46,18 @@
             android:layout_width="240dp"
             android:textColor="@color/black"
             android:layout_height="44dp"
-            android:text="4"
+            android:text="256"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
+
         <RadioButton
-            android:id="@+id/RadiobuttonTrue"
+            android:id="@+id/Radiobutton1"
             android:layout_width="240dp"
-            android:textColor="@color/black"
             android:layout_height="44dp"
-            android:text="1"
+            android:textColor="@color/black"
+            android:text="756"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
@@ -63,14 +66,13 @@
     </RadioGroup>
 
     <TextView
-        android:id="@+id/textView"
+        android:id="@+id/FirstTV"
         android:layout_width="369dp"
         android:layout_height="223dp"
         android:textColor="#000000"
+        android:text=" נתונה סדרה הנדסית:    ,..., 2,4,8,16,32,64
+        מצא את האיבר העשירי בסדרה."
         android:textSize="20dp"
-        android:text="סכום 5 האיברים הראשונים הוא 25
-
-סכום 10 האיברים הראשונים הוא 100, מצא את היבר הראשון בסדרה"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.619"
@@ -96,16 +98,28 @@
         android:id="@+id/buttonNextQues"
         android:layout_width="119dp"
         android:layout_height="80dp"
-        android:backgroundTint="#212B97"
-        android:textColor="@color/white"
+        android:backgroundTint="#1D2895"
         android:text="Next question"
+        android:textColor="@color/white"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.052"
+        app:layout_constraintHorizontal_bias="0.054"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.984" />
+        app:layout_constraintVertical_bias="0.989" />
 
+    <Button
+        android:id="@+id/StopButton"
+        android:layout_width="117dp"
+        android:layout_height="66dp"
+        android:text="Stop"
+        android:backgroundTint="#DE2727"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.122"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.049" />
 
 
 </androidx.constraintlayout.widget.ConstraintLayout>
